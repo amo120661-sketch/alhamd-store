@@ -1,1 +1,10 @@
-﻿{"notifications":[]}
+{
+  "notifications": [
+    {
+      "id": "probe-1798632570522",
+      "title": "اختبار الإشعارات",
+      "body": "اختبار وصول الإشعار لتطبيق الحمد",
+      "url": "/alhamd-store/"
+    }
+  ]
+}
