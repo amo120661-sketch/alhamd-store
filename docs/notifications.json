@@ -1,16 +1,1 @@
-{
-  "notifications": [
-    {
-      "id": "n-1798634965956-ils4u1",
-      "title": "الحمد جملة وتجزئة",
-      "body": "تست تست",
-      "url": "/alhamd-store/"
-    },
-    {
-      "id": "ghaction-1798635023661",
-      "title": "اختبار GitHub Actions",
-      "body": "وصول الإشعار بدون تشغيل الكمبيوتر",
-      "url": "/alhamd-store/"
-    }
-  ]
-}
+{"notifications":[]}
