@@ -1,1 +1,10 @@
-{"notifications":[]}
+{
+  "notifications": [
+    {
+      "id": "instant-1798634603778",
+      "title": "إشعار فوري للتطبيق",
+      "body": "وصل الإشعار أثناء فتح التطبيق",
+      "url": "/alhamd-store/"
+    }
+  ]
+}
