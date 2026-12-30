@@ -1,0 +1,28 @@
+name: Publish app notifications
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish queued admin notifications
+        env:
+          SUPABASE_URL: https://vvoybpgxftsouscxplrr.supabase.co
+          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ2b3licGd4ZnRzb3VzY3hwbHJyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwMTQ4MTUsImV4cCI6MjExMDU5MDgxNX0.rSBeWRETFZYwlfZsQftAaoJVWkWxNFBYdsdGn8H64-k
+        run: node .github/scripts/publish-notifications.mjs
+      - name: Commit updated notifications.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/notifications.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish app notifications from admin queue"
+            git push
+          fi
