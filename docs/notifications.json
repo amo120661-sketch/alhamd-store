@@ -1,16 +1,1 @@
-{
-  "notifications": [
-    {
-      "id": "n-test-live",
-      "title": "الحمد جملة وتجزئة",
-      "body": "اختبار إشعار من الإدارة - تم الإصلاح",
-      "url": "/alhamd-store/"
-    },
-    {
-      "id": "n-1798678385351-wh3ol7",
-      "title": "الحمد جملة وتجزئة",
-      "body": "تأكيد إعادة برمجة نظام الإشعارات",
-      "url": "/alhamd-store/"
-    }
-  ]
-}
+{"notifications":[]}
